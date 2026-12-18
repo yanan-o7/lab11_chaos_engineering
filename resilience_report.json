@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-18T22:56:53.965723",
+  "success_rate": 100.0,
+  "avg_duration": 0.6912104288736979,
+  "total_retries": 0,
+  "total_dlq_errors": 0,
+  "total_chaos_experiments": 2,
+  "detailed_metrics": [
+    {
+      "timestamp": "2026-12-18T22:56:32.814943",
+      "iteration": 1,
+      "pipeline_success": true,
+      "pipeline_duration": 2.0693724155426025,
+      "retry_count": 0,
+      "dlq_errors": 0,
+      "chaos_experiments": 0
+    },
+    {
+      "timestamp": "2026-12-18T22:56:43.504694",
+      "iteration": 2,
+      "pipeline_success": true,
+      "pipeline_duration": 0.0023758411407470703,
+      "retry_count": 0,
+      "dlq_errors": 0,
+      "chaos_experiments": 1
+    },
+    {
+      "timestamp": "2026-12-18T22:56:53.507080",
+      "iteration": 3,
+      "pipeline_success": true,
+      "pipeline_duration": 0.0018830299377441406,
+      "retry_count": 0,
+      "dlq_errors": 0,
+      "chaos_experiments": 2
+    }
+  ]
+}

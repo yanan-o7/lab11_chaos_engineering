@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-18T22:56:53.513659",
+  "total_experiments": 2,
+  "successful_experiments": 2,
+  "success_rate": 100.0,
+  "experiment_details": [
+    {
+      "timestamp": "2026-12-18T22:56:36.879901",
+      "type": "HIGH_CPU_LOAD",
+      "description": "Нагрузка CPU 70% в течение 5с",
+      "success": true,
+      "duration": 5
+    },
+    {
+      "timestamp": "2026-12-18T22:56:51.901490",
+      "type": "SERVICE_FAILURE",
+      "description": "Отказ SQS в течение 5с",
+      "success": true,
+      "duration": 5
+    }
+  ],
+  "statistics": {
+    "count": {
+      "HIGH_CPU_LOAD": 1,
+      "SERVICE_FAILURE": 1
+    },
+    "successes": {
+      "HIGH_CPU_LOAD": 1,
+      "SERVICE_FAILURE": 1
+    },
+    "avg_duration": {
+      "HIGH_CPU_LOAD": 5.0,
+      "SERVICE_FAILURE": 5.0
+    },
+    "success_rate": {
+      "HIGH_CPU_LOAD": 100.0,
+      "SERVICE_FAILURE": 100.0
+    }
+  }
+}
